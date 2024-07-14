@@ -1,0 +1,9 @@
+[project]
+name = "django-dating-blog-widget"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["django>=4.2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
